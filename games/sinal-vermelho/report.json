@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-29T19:10:27+00:00",
+  "date": "2026-12-01T00:00:29+00:00",
   "mock": true,
   "seed": {
-    "id": "peça-solta",
-    "genre": "tetris-like",
-    "mechanic": "encaixar peças que escorregam",
-    "theme": "oficina de motos",
-    "twist": "peça oleosa desliza até bater"
+    "id": "correio-vento",
+    "genre": "delivery",
+    "mechanic": "entregar cartas planando com o vento",
+    "theme": "vila de morros",
+    "twist": "rajadas viram atalhos e armadilhas"
   },
   "spec": {
     "name": "sinal-vermelho",
