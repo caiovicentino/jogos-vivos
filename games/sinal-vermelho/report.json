@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14T02:26:33+00:00",
+  "date": "2026-12-15T08:32:48+00:00",
   "mock": true,
   "seed": {
-    "id": "rebote-solitario",
-    "genre": "breakout",
-    "mechanic": "rebater a bola em blocos que caem",
-    "theme": "estúdio de gravação",
-    "twist": "o som de cada hit é uma nota da mesma escala"
+    "id": "enxame-vidro",
+    "genre": "shooter",
+    "mechanic": "atirar em enxames que se fragmentam",
+    "theme": "estufa de vidro",
+    "twist": "estilhaços viram munição"
   },
   "spec": {
     "name": "sinal-vermelho",
