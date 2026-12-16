@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-15T08:32:48+00:00",
+  "date": "2026-12-16T04:59:55+00:00",
   "mock": true,
   "seed": {
-    "id": "enxame-vidro",
-    "genre": "shooter",
-    "mechanic": "atirar em enxames que se fragmentam",
-    "theme": "estufa de vidro",
-    "twist": "estilhaços viram munição"
+    "id": "corda-bamba",
+    "genre": "equilíbrio",
+    "mechanic": "manter personagem na corda com micro-ajustes",
+    "theme": "circo noturno",
+    "twist": "vento muda de direção com o tempo"
   },
   "spec": {
     "name": "sinal-vermelho",
