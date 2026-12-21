@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20T16:04:27+00:00",
+  "date": "2026-12-21T20:11:03+00:00",
   "mock": true,
   "seed": {
-    "id": "formigueiro",
-    "genre": "simulação",
-    "mechanic": "rotear fileiras de formigas até o açúcar",
-    "theme": "quintal gigante",
-    "twist": "formigas seguem o cheiro do último caminho traçado"
+    "id": "dente-dourado",
+    "genre": "roguelite",
+    "mechanic": "salas curtas com inimigos que somam combo",
+    "theme": "cofre antigo",
+    "twist": "o ouro coletado aumenta o tamanho da porta de saída"
   },
   "spec": {
     "name": "sinal-vermelho",
