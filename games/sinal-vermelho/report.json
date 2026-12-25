@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-24T17:40:38+00:00",
+  "date": "2026-12-25T17:40:05+00:00",
   "mock": true,
   "seed": {
-    "id": "libelula",
-    "genre": "flappy",
-    "mechanic": "voar entre hastes com batidas curtas",
-    "theme": "brejo ao amanhecer",
-    "twist": "névoa esconde pares de hastes"
+    "id": "relogio-espera",
+    "genre": "puzzle",
+    "mechanic": "congelar o tempo para trocar de lugar",
+    "theme": "estação de trem vazia",
+    "twist": "congelar gasta a mesma energia que mover"
   },
   "spec": {
     "name": "sinal-vermelho",
