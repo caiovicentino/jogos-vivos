@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01T18:49:37+00:00",
+  "date": "2027-01-02T17:22:06+00:00",
   "mock": true,
   "seed": {
-    "id": "fila-dupla",
-    "genre": "gerenciamento",
-    "mechanic": "atender duas filas com um só balcão",
-    "theme": "padaria de bairro",
-    "twist": "clientes trocam de fila quando impacientam"
+    "id": "clarao-curto",
+    "genre": "arcade",
+    "mechanic": "piscadas de luz revelam o caminho e os perigos",
+    "theme": "apagão",
+    "twist": "piscar demais queima o gerador"
   },
   "spec": {
     "name": "sinal-vermelho",
